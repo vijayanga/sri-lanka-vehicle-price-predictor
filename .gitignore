@@ -20,8 +20,12 @@ Thumbs.db
 *.tmp.csv
 *.log
 
-# Assignment sheet PDF (keep private, do not publish in public repo)
+# Assignment sheet & course lecture labs (keep private, do not publish in public repo)
 Assignment Guidelines.pdf
+Lecture slide and labs/
+
+# CatBoost training logs
+catboost_info/
 
 # Intermediate/raw scraper caches and partial checkpoints (final dataset is in dataset_publish/ & Kaggle)
 data/raw/
