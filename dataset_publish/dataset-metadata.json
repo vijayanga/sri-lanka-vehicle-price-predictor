@@ -1,0 +1,17 @@
+{
+  "title": "Sri Lanka Used Vehicle Prices Dataset (2026-2027)",
+  "id": "YOUR_KAGGLE_USERNAME/sri-lanka-used-vehicle-prices-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "keywords": [
+    "sri lanka",
+    "automobiles and vehicles",
+    "tabular",
+    "regression",
+    "pricing",
+    "web scraping"
+  ]
+}
