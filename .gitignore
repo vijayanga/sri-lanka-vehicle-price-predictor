@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter / IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.tmp.csv
+*.log
+
+# Assignment sheet PDF (keep private, do not publish in public repo)
+Assignment Guidelines.pdf
+
+# Intermediate/raw scraper caches and partial checkpoints (final dataset is in dataset_publish/ & Kaggle)
+data/raw/
+data/processed/sri_lanka_vehicles_clean.csv
+data/processed/sri_lanka_vehicles_clean_latest.csv
+data/processed/sri_lanka_vehicles_5k_clean.csv
