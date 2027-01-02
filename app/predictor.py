@@ -3,16 +3,16 @@
 from __future__ import annotations
 
 import json
+import pickle
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
-import joblib
 import numpy as np
 import pandas as pd
 from catboost import Pool
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MODEL_BUNDLE_PATH = PROJECT_ROOT / "models" / "model_bundle.joblib"
+MODEL_PKL_PATH = PROJECT_ROOT / "models" / "vehicle_price_model.pkl"
 METRICS_PATH = PROJECT_ROOT / "models" / "metrics.json"
 UI_META_PATH = PROJECT_ROOT / "models" / "ui_metadata.json"
 DATASET_PATH = PROJECT_ROOT / "data" / "processed" / "sri_lanka_vehicles_ml_ready.csv"
@@ -70,8 +70,9 @@ FEATURE_LABELS = {
 
 
 def load_artifacts() -> Tuple[Dict[str, Any], Dict[str, Any], Dict[str, Any], pd.DataFrame]:
-    """Load saved CatBoost bundle, metrics, UI metadata, and cleaned dataset."""
-    bundle = joblib.load(MODEL_BUNDLE_PATH)
+    """Load saved CatBoost .pkl bundle, metrics, UI metadata, and cleaned dataset."""
+    with open(MODEL_PKL_PATH, "rb") as f:
+        bundle = pickle.load(f)
     metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
     ui_meta = json.loads(UI_META_PATH.read_text(encoding="utf-8"))
     df = pd.read_csv(DATASET_PATH)
