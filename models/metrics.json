@@ -1,0 +1,145 @@
+{
+  "dataset_rows": 5067,
+  "train_rows": 4053,
+  "test_rows": 1014,
+  "models": [
+    {
+      "Model": "Baseline 1: Linear Regression (Lab 1)",
+      "R2 (LKR)": 0.8033,
+      "R2 (Log)": 0.9336,
+      "MAE (LKR)": 2840356.0,
+      "Median AE (LKR)": 881849.0,
+      "RMSE (LKR)": 9093972.0,
+      "MAPE (%)": 15.94,
+      "Within +-15% (%)": 66.96,
+      "Within +-20% (%)": 75.64
+    },
+    {
+      "Model": "Baseline 2: Decision Tree (Lab 4)",
+      "R2 (LKR)": 0.8259,
+      "R2 (Log)": 0.9137,
+      "MAE (LKR)": 2736412.0,
+      "Median AE (LKR)": 640940.0,
+      "RMSE (LKR)": 8555148.0,
+      "MAPE (%)": 16.47,
+      "Within +-15% (%)": 70.32,
+      "Within +-20% (%)": 77.81
+    },
+    {
+      "Model": "CatBoost Regressor (Default)",
+      "R2 (LKR)": 0.8938,
+      "R2 (Log)": 0.9506,
+      "MAE (LKR)": 2240889.0,
+      "Median AE (LKR)": 596422.0,
+      "RMSE (LKR)": 6680777.0,
+      "MAPE (%)": 12.81,
+      "Within +-15% (%)": 75.84,
+      "Within +-20% (%)": 82.05
+    },
+    {
+      "Model": "CatBoost Regressor (3-Fold CV Tuned)",
+      "R2 (LKR)": 0.8942,
+      "R2 (Log)": 0.9535,
+      "MAE (LKR)": 2083594.0,
+      "Median AE (LKR)": 549587.0,
+      "RMSE (LKR)": 6671195.0,
+      "MAPE (%)": 12.26,
+      "Within +-15% (%)": 76.92,
+      "Within +-20% (%)": 83.04
+    }
+  ],
+  "cv_tuning_results": [
+    {
+      "Config": 4,
+      "depth": 7,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5.0,
+      "avg_best_iter": 1194,
+      "CV_Log_RMSE_Mean": 0.22946,
+      "CV_Log_RMSE_Std": 0.00453
+    },
+    {
+      "Config": 3,
+      "depth": 6,
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 6.0,
+      "avg_best_iter": 1206,
+      "CV_Log_RMSE_Mean": 0.22981,
+      "CV_Log_RMSE_Std": 0.00446
+    },
+    {
+      "Config": 2,
+      "depth": 6,
+      "learning_rate": 0.06,
+      "l2_leaf_reg": 3.0,
+      "avg_best_iter": 1001,
+      "CV_Log_RMSE_Mean": 0.2305,
+      "CV_Log_RMSE_Std": 0.00601
+    },
+    {
+      "Config": 1,
+      "depth": 5,
+      "learning_rate": 0.08,
+      "l2_leaf_reg": 3.0,
+      "avg_best_iter": 875,
+      "CV_Log_RMSE_Mean": 0.23094,
+      "CV_Log_RMSE_Std": 0.008
+    }
+  ],
+  "best_params": {
+    "depth": 7,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 5.0,
+    "iterations": 1373
+  },
+  "top_shap_features": [
+    {
+      "Feature": "engine_cc",
+      "Mean |SHAP| (log price)": 0.2751844338962824
+    },
+    {
+      "Feature": "year",
+      "Mean |SHAP| (log price)": 0.17409940335915766
+    },
+    {
+      "Feature": "vehicle_age",
+      "Mean |SHAP| (log price)": 0.14907410114711317
+    },
+    {
+      "Feature": "make",
+      "Mean |SHAP| (log price)": 0.11081002326975113
+    },
+    {
+      "Feature": "is_luxury_brand",
+      "Mean |SHAP| (log price)": 0.09825719057598066
+    },
+    {
+      "Feature": "transmission",
+      "Mean |SHAP| (log price)": 0.07152505533047453
+    },
+    {
+      "Feature": "vehicle_type",
+      "Mean |SHAP| (log price)": 0.061500957809143164
+    },
+    {
+      "Feature": "mileage_km",
+      "Mean |SHAP| (log price)": 0.06132858230590955
+    },
+    {
+      "Feature": "make_model",
+      "Mean |SHAP| (log price)": 0.05885573322389887
+    },
+    {
+      "Feature": "body_type",
+      "Mean |SHAP| (log price)": 0.05013723872076535
+    },
+    {
+      "Feature": "condition",
+      "Mean |SHAP| (log price)": 0.03169431987519108
+    },
+    {
+      "Feature": "fuel_type",
+      "Mean |SHAP| (log price)": 0.026711124813528248
+    }
+  ]
+}

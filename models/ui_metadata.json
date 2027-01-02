@@ -1,0 +1,4718 @@
+{
+  "makes": [
+    "Alfa Romeo",
+    "Audi",
+    "BAIC",
+    "BMW",
+    "BYD",
+    "Bajaj",
+    "Bentley",
+    "Borgward",
+    "Cadillac",
+    "Chery",
+    "Chevrolet",
+    "DFSK",
+    "Daewoo",
+    "Daihatsu",
+    "Datsun",
+    "Dongfeng",
+    "Ferrari",
+    "Fiat",
+    "Ford",
+    "Honda",
+    "Hyundai",
+    "Isuzu",
+    "JAC",
+    "JAECOO",
+    "Jaguar",
+    "Jeep",
+    "Jetour",
+    "Kaiyi",
+    "Kia",
+    "Land Rover",
+    "Lexus",
+    "Lotus",
+    "MG",
+    "Mahindra",
+    "Maruti Suzuki",
+    "Maxus",
+    "Mazda",
+    "Mercedes Benz",
+    "Micro",
+    "Mini",
+    "Mitsubishi",
+    "Nissan",
+    "Other brand",
+    "Perodua",
+    "Peugeot",
+    "Porsche",
+    "Proton",
+    "Renault",
+    "Rivon",
+    "Skoda",
+    "Ssang Yong",
+    "Subaru",
+    "Suzuki",
+    "Tata",
+    "Tesla",
+    "Toyota",
+    "Volkswagen",
+    "Volvo",
+    "Zotye"
+  ],
+  "make_to_models": {
+    "Alfa Romeo": [
+      "Other Model"
+    ],
+    "Audi": [
+      "A1",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A8",
+      "Q2",
+      "Q3",
+      "Q4 E-Tron S Line",
+      "Q5",
+      "Q7",
+      "Q8 E Tron 50",
+      "e-tron"
+    ],
+    "BAIC": [
+      "Other Model",
+      "X55 II"
+    ],
+    "BMW": [
+      "218i",
+      "220i",
+      "225XE",
+      "316i",
+      "318i",
+      "320d",
+      "320i",
+      "420i",
+      "520d",
+      "520i",
+      "523i",
+      "525i",
+      "530e",
+      "630i",
+      "735Li",
+      "740Le",
+      "740e",
+      "740i",
+      "ActiveHybrid 7",
+      "M3",
+      "Other Model",
+      "X1",
+      "X3",
+      "X5",
+      "X5 M",
+      "i3",
+      "i5",
+      "i7",
+      "i8"
+    ],
+    "BYD": [
+      "ATTO 3",
+      "Other model",
+      "Seal",
+      "Sealion 6",
+      "Sealion 8 DM-p",
+      "Shark 6"
+    ],
+    "Bajaj": [
+      "Qute"
+    ],
+    "Bentley": [
+      "Bentayga",
+      "Flying Spur",
+      "Other Model"
+    ],
+    "Borgward": [
+      "BX5"
+    ],
+    "Cadillac": [
+      "Other Model"
+    ],
+    "Chery": [
+      "QQ",
+      "Tiggo"
+    ],
+    "Chevrolet": [
+      "Aveo",
+      "Camaro",
+      "Cruze"
+    ],
+    "DFSK": [
+      "Glory",
+      "Glory-i-Auto",
+      "Other Model",
+      "V27"
+    ],
+    "Daewoo": [
+      "Lanos",
+      "Other Model"
+    ],
+    "Daihatsu": [
+      "Atrai Wagon",
+      "Attrai",
+      "Boon",
+      "Canbus",
+      "Cast Activa",
+      "Charade",
+      "Charmant",
+      "Copen",
+      "Cuore",
+      "Esse",
+      "Hijet",
+      "Mira",
+      "Move",
+      "Other Model",
+      "Rocky",
+      "Taft",
+      "Tanto",
+      "Terios"
+    ],
+    "Datsun": [
+      "Other Model",
+      "Redi Go"
+    ],
+    "Dongfeng": [
+      "Box EV"
+    ],
+    "Ferrari": [
+      "Other Model"
+    ],
+    "Fiat": [
+      "Linea",
+      "Other Model",
+      "Punto",
+      "Uno"
+    ],
+    "Ford": [
+      "Ecosport",
+      "Everest",
+      "Festiva",
+      "Fiesta",
+      "Focus",
+      "Laser",
+      "Mustang",
+      "Other Model",
+      "Ranger",
+      "Raptor Ranger",
+      "Territory"
+    ],
+    "Honda": [
+      "Accord",
+      "Acty",
+      "CRV",
+      "City",
+      "Civic",
+      "Crossroad",
+      "Fit",
+      "Fit Aria",
+      "Fit She's",
+      "Fit Shuttle",
+      "Freed",
+      "Grace",
+      "Insight",
+      "Integra",
+      "N-Box",
+      "N-WGN",
+      "Vezel",
+      "Vezel RS Premium",
+      "WR-V"
+    ],
+    "Hyundai": [
+      "Accent",
+      "Atos",
+      "Creta",
+      "Elantra",
+      "Eon",
+      "Excel",
+      "Grand i10",
+      "Ioniq",
+      "Matrix",
+      "Other Model",
+      "Santa Fe",
+      "Santro",
+      "Sonata",
+      "Stellar",
+      "Tucson",
+      "Venue"
+    ],
+    "Isuzu": [
+      "Fargo",
+      "Gemini",
+      "Other Model",
+      "Panther",
+      "Smart cab"
+    ],
+    "JAC": [
+      "Other Model",
+      "T9"
+    ],
+    "JAECOO": [
+      "J7",
+      "J8",
+      "Other Model"
+    ],
+    "Jaguar": [
+      "F-Pace",
+      "XE",
+      "XF"
+    ],
+    "Jeep": [
+      "Cherokee",
+      "Compass",
+      "Gladiator Rubicon",
+      "Grand Cherokee",
+      "Renegade",
+      "Wrangler"
+    ],
+    "Jetour": [
+      "T2"
+    ],
+    "Kaiyi": [
+      "X3 Pro EV"
+    ],
+    "Kia": [
+      "Cadenza",
+      "Carens",
+      "Cerato",
+      "Optima",
+      "Picanto",
+      "Rio",
+      "Sephia",
+      "Sonet",
+      "Sorento",
+      "Spectra",
+      "Sportage",
+      "Stonic",
+      "Syros"
+    ],
+    "Land Rover": [
+      "Defender",
+      "Defender 110",
+      "Discovery",
+      "Discovery Sport",
+      "Freelander",
+      "Range Rover",
+      "Range Rover Evoque",
+      "Range Rover PHEV",
+      "Range Rover Sport",
+      "Range Rover Velar"
+    ],
+    "Lexus": [
+      "HS250H",
+      "LBX",
+      "LS500h",
+      "LX570",
+      "LX600",
+      "RX350",
+      "RX450",
+      "RX500h",
+      "UX"
+    ],
+    "Lotus": [
+      "Eletre R-Dynamic"
+    ],
+    "MG": [
+      "HS Hybrid+",
+      "Hector Plus",
+      "MG4 V Long Range",
+      "ZS"
+    ],
+    "Mahindra": [
+      "Bolero",
+      "KUV 100",
+      "Other Model",
+      "Scorpio",
+      "Scorpio Pikup",
+      "XUV 3XO"
+    ],
+    "Maruti Suzuki": [
+      "800",
+      "Alto"
+    ],
+    "Maxus": [
+      "T90"
+    ],
+    "Mazda": [
+      "2",
+      "3",
+      "6",
+      "Brawny",
+      "CX-5",
+      "Carol",
+      "Demio",
+      "Familia",
+      "Flair",
+      "Other Model",
+      "Scrum"
+    ],
+    "Mercedes Benz": [
+      "A180",
+      "C160",
+      "C180",
+      "C200",
+      "C220",
+      "C250",
+      "C300",
+      "C350",
+      "CLA 180",
+      "CLA 200",
+      "CLA 250",
+      "CLK 240 Coupe",
+      "CLS",
+      "E200",
+      "E240",
+      "E250",
+      "E300",
+      "E350",
+      "EQB",
+      "EQB 300",
+      "EQE 300",
+      "EQS 450",
+      "G Wagon",
+      "G450d",
+      "G63 AMG",
+      "GLA 180",
+      "GLA 200",
+      "GLB",
+      "GLC 250",
+      "GLC 300",
+      "GLE 300D",
+      "GLE 400",
+      "GLS 600",
+      "GLS350",
+      "ML320",
+      "ML350",
+      "Other Model",
+      "S300",
+      "S320",
+      "S350",
+      "S500",
+      "S560",
+      "S580e",
+      "SL 400",
+      "SLK 200",
+      "X250d"
+    ],
+    "Micro": [
+      "Almas Turbo",
+      "BAIC",
+      "Emgrand",
+      "Geely",
+      "Glory",
+      "Korondo",
+      "Kyron",
+      "MX 7",
+      "Mpv",
+      "Panda",
+      "Panda Cross",
+      "Rexton",
+      "Trend"
+    ],
+    "Mini": [
+      "Cooper",
+      "Countryman"
+    ],
+    "Mitsubishi": [
+      "ASX",
+      "Colt",
+      "Delica",
+      "EK Custom",
+      "Eclipse Cross",
+      "L200",
+      "L300",
+      "Lancer",
+      "Minicab",
+      "Montero",
+      "Other Model",
+      "Outlander",
+      "Pajero",
+      "RVR",
+      "Strada",
+      "Triton GSR",
+      "Xpander",
+      "eK Space",
+      "eK Wagon"
+    ],
+    "Nissan": [
+      "AD Wagon",
+      "Almera",
+      "B11",
+      "Bluebird",
+      "Caravan",
+      "Cefiro",
+      "Clipper",
+      "Dayz",
+      "Double cab",
+      "Dualis",
+      "Dutsun",
+      "FB13",
+      "GT-R",
+      "Gravite",
+      "Juke",
+      "Largo",
+      "Leaf",
+      "Lucino",
+      "Magnite",
+      "March",
+      "NV200",
+      "NV350",
+      "Navara",
+      "Other Model",
+      "Patrol",
+      "Presea",
+      "Primera",
+      "Pulsar",
+      "Qashqai",
+      "ROOX HIGHWAY STAR X",
+      "Roox",
+      "Serena",
+      "Sunny",
+      "Sylphy",
+      "Teana",
+      "Tekton",
+      "Tiida",
+      "Vanette",
+      "Wingroad",
+      "X Trail E Power",
+      "X-Trail"
+    ],
+    "Other brand": [
+      "Other model"
+    ],
+    "Perodua": [
+      "Axia",
+      "Bezza",
+      "Kancil",
+      "Kelisa",
+      "Kenari",
+      "Viva Elite"
+    ],
+    "Peugeot": [
+      "2008",
+      "3008",
+      "406",
+      "407",
+      "5008",
+      "508",
+      "Other Model"
+    ],
+    "Porsche": [
+      "718 Boxter",
+      "718 Cayman",
+      "911 Carrera",
+      "911 GT3",
+      "911 GTS",
+      "Cayenne",
+      "Macan",
+      "Panamera",
+      "Taycan"
+    ],
+    "Proton": [
+      "Waja",
+      "Wira"
+    ],
+    "Renault": [
+      "KWID"
+    ],
+    "Rivon": [
+      "320 Elviria",
+      "G 050"
+    ],
+    "Skoda": [
+      "Karoq",
+      "Kylaq"
+    ],
+    "Ssang Yong": [
+      "Actyon",
+      "Korando",
+      "Kyron",
+      "Rexton"
+    ],
+    "Subaru": [
+      "Crosstrek",
+      "Forester",
+      "Impreza",
+      "Other Model",
+      "STI",
+      "XV"
+    ],
+    "Suzuki": [
+      "A-Star",
+      "Alto",
+      "Baleno",
+      "Celerio",
+      "Cultus",
+      "Ertiga",
+      "Escudo",
+      "Estilo",
+      "Every",
+      "Fronx",
+      "Grand Vitara",
+      "Hustler",
+      "Ignis",
+      "Jimny",
+      "Liana",
+      "Maruti",
+      "Other Model",
+      "SX4",
+      "Smile",
+      "Spacia",
+      "Swift",
+      "Vitara",
+      "Wagon R",
+      "Wagon R FX",
+      "Wagon R FZ",
+      "Wagon R Stingray",
+      "Wagon R ZX",
+      "XBee",
+      "Zen"
+    ],
+    "Tata": [
+      "Curvv",
+      "Indica",
+      "Nano",
+      "Nexon",
+      "Sumo"
+    ],
+    "Tesla": [
+      "Model 3",
+      "Model Y"
+    ],
+    "Toyota": [
+      "4Runner",
+      "Allex",
+      "Allion",
+      "Alphard",
+      "Aqua",
+      "Avanza",
+      "Axio",
+      "Belta",
+      "CHR",
+      "Caldina",
+      "Camry",
+      "Carina",
+      "Corolla",
+      "Corona",
+      "Crown",
+      "Cynos",
+      "Dolphin",
+      "FJ Cruiser",
+      "Fortuner",
+      "GDH",
+      "Harrier",
+      "Hiace",
+      "Hiace KDH",
+      "Hilux",
+      "Hyryder",
+      "Hyryder V",
+      "IST",
+      "KDH",
+      "KR42V",
+      "Land Cruiser",
+      "Land Cruiser 79",
+      "Land Cruiser Prado",
+      "Land Cruiser Sahara",
+      "Liteace",
+      "Mark",
+      "Noah",
+      "Other Model",
+      "Passo",
+      "Pixis",
+      "Platz",
+      "Premio",
+      "Prius",
+      "RAV4",
+      "Raize",
+      "Roomy",
+      "Rush",
+      "Sienta",
+      "Soluna",
+      "Sprinter",
+      "Starlet",
+      "Supra",
+      "TUNDRA",
+      "Taisor",
+      "Tank",
+      "Tercel",
+      "Townace",
+      "Urban Cruiser",
+      "UrbanCruiser Hyryder",
+      "Vanguard",
+      "Vellfire",
+      "Vios",
+      "Vista",
+      "Vitz",
+      "Voxy",
+      "Wigo",
+      "Yaris",
+      "Yaris Ativ",
+      "Yaris Cross"
+    ],
+    "Volkswagen": [
+      "Beetle",
+      "Golf",
+      "ID",
+      "Other Model",
+      "Passat",
+      "Polo",
+      "T-Cross",
+      "Taigun",
+      "Tiguan",
+      "Virtus"
+    ],
+    "Volvo": [
+      "850",
+      "XC90"
+    ],
+    "Zotye": [
+      "Extreme",
+      "Z100"
+    ]
+  },
+  "vehicle_types": [
+    "Car",
+    "SUV / 4x4",
+    "Van"
+  ],
+  "conditions": [
+    "Brand New",
+    "Import",
+    "Reconditioned",
+    "Used"
+  ],
+  "transmissions": [
+    "Automatic",
+    "Manual",
+    "Tiptronic",
+    "Unknown"
+  ],
+  "body_types": [
+    "Convertible",
+    "Coupe/Sports",
+    "Hatchback",
+    "MPV",
+    "Other / Unspecified",
+    "SUV / 4x4",
+    "Saloon",
+    "Station wagon",
+    "Van"
+  ],
+  "fuel_types": [
+    "Diesel",
+    "Electric",
+    "Hybrid",
+    "Petrol",
+    "Unknown"
+  ],
+  "districts": [
+    "Ampara",
+    "Anuradhapura",
+    "Badulla",
+    "Batticaloa",
+    "Colombo",
+    "Galle",
+    "Gampaha",
+    "Hambantota",
+    "Jaffna",
+    "Kalutara",
+    "Kandy",
+    "Kegalle",
+    "Kilinochchi",
+    "Kurunegala",
+    "Matale",
+    "Matara",
+    "Monaragala",
+    "Mullativu",
+    "Nuwara Eliya",
+    "Polonnaruwa",
+    "Puttalam",
+    "Ratnapura",
+    "Trincomalee",
+    "Vavuniya"
+  ],
+  "district_to_cities": {
+    "Ampara": [
+      "Akkarepattu",
+      "Ampara City",
+      "Kalmunai",
+      "Komari"
+    ],
+    "Anuradhapura": [
+      "Anuradhapura City",
+      "Eppawala",
+      "Galenbindunuwewa",
+      "Galnewa",
+      "Kekirawa",
+      "Mihintale",
+      "Nochchiyagama",
+      "Talawa"
+    ],
+    "Badulla": [
+      "Badulla City",
+      "Bandarawela",
+      "Diyatalawa",
+      "Mahiyanganaya",
+      "Passara",
+      "Welimada"
+    ],
+    "Batticaloa": [
+      "Batticaloa City"
+    ],
+    "Colombo": [
+      "Angoda",
+      "Athurugiriya",
+      "Avissawella",
+      "Battaramulla",
+      "Boralesgamuwa",
+      "Colombo 1",
+      "Colombo 10",
+      "Colombo 11",
+      "Colombo 12",
+      "Colombo 13",
+      "Colombo 14",
+      "Colombo 15",
+      "Colombo 2",
+      "Colombo 3",
+      "Colombo 4",
+      "Colombo 5",
+      "Colombo 6",
+      "Colombo 7",
+      "Colombo 8",
+      "Colombo 9",
+      "Dehiwala",
+      "Godagama",
+      "Hanwella",
+      "Homagama",
+      "Kaduwela",
+      "Kalubowila",
+      "Kesbewa",
+      "Kohuwala",
+      "Kolonnawa",
+      "Kotikawatta",
+      "Kottawa",
+      "Kotte",
+      "Maharagama",
+      "Malabe",
+      "Meegoda",
+      "Moratuwa",
+      "Mount Lavinia",
+      "Nawala",
+      "Nugegoda",
+      "Padukka",
+      "Pannipitiya",
+      "Piliyandala",
+      "Polgasowita",
+      "Rajagiriya",
+      "Ranala",
+      "Ratmalana",
+      "Talawatugoda",
+      "Wellampitiya"
+    ],
+    "Galle": [
+      "Ahangama",
+      "Ambalangoda",
+      "Baddegama",
+      "Balapitiya",
+      "Batapola",
+      "Bentota",
+      "Elpitiya",
+      "Galle City",
+      "Hikkaduwa",
+      "Karandeniya",
+      "Karapitiya",
+      "Kosgoda",
+      "Neluwa",
+      "Uragasmanhandiya"
+    ],
+    "Gampaha": [
+      "Biyagama",
+      "Delgoda",
+      "Divulapitiya",
+      "Dompe",
+      "Gampaha City",
+      "Ganemulla",
+      "Gonawala",
+      "Ja-Ela",
+      "Kadawatha",
+      "Kandana",
+      "Katunayake",
+      "Kelaniya",
+      "Kiribathgoda",
+      "Kirindiwela",
+      "Minuwangoda",
+      "Mirigama",
+      "Miriswatta",
+      "Negombo",
+      "Nittambuwa",
+      "Peliyagoda",
+      "Pugoda",
+      "Ragama",
+      "Seeduwa",
+      "Veyangoda",
+      "Wattala",
+      "Weliweriya",
+      "Yakkala"
+    ],
+    "Hambantota": [
+      "Ambalantota",
+      "Beliatta",
+      "Hambantota City",
+      "Tangalla",
+      "Tissamaharama"
+    ],
+    "Jaffna": [
+      "Chavakachcheri",
+      "Jaffna City",
+      "Nallur"
+    ],
+    "Kalutara": [
+      "Alutgama",
+      "Bandaragama",
+      "Beruwala",
+      "Gonapola",
+      "Horana",
+      "Ingiriya",
+      "Kalutara City",
+      "Kevitiyagala",
+      "Matugama",
+      "Panadura",
+      "Wadduwa"
+    ],
+    "Kandy": [
+      "Ampitiya",
+      "Digana",
+      "Dodamwala",
+      "Doluwa",
+      "Galagedara",
+      "Gampola",
+      "Kadugannawa",
+      "Kandy City",
+      "Katugastota",
+      "Kundasale",
+      "Madawala Bazaar",
+      "Nawalapitiya",
+      "Peradeniya",
+      "Pilimatalawa",
+      "Poththapitiya",
+      "Udunuwara",
+      "Wattegama"
+    ],
+    "Kegalle": [
+      "Dehiowita",
+      "Galigamuwa",
+      "Kegalle City",
+      "Kitulgala",
+      "Mawanella",
+      "Rambukkana",
+      "Ruwanwella",
+      "Warakapola",
+      "Yatiyantota"
+    ],
+    "Kilinochchi": [
+      "Kilinochchi City"
+    ],
+    "Kurunegala": [
+      "Alawwa",
+      "Bingiriya",
+      "Galgamuwa",
+      "Giriulla",
+      "Hettipola",
+      "Ibbagamuwa",
+      "Kuliyapitiya",
+      "Kurunegala City",
+      "Mawathagama",
+      "Narammala",
+      "Nikaweratiya",
+      "Pannala",
+      "Polgahawela",
+      "Wariyapola"
+    ],
+    "Matale": [
+      "Dambulla",
+      "Galewela",
+      "Matale City",
+      "Palapathwela",
+      "Ukuwela"
+    ],
+    "Matara": [
+      "Akuressa",
+      "Deniyaya",
+      "Dikwella",
+      "Hakmana",
+      "Kamburupitiya",
+      "Kekanadurra",
+      "Matara City",
+      "Weligama"
+    ],
+    "Monaragala": [
+      "Bibile",
+      "Buttala",
+      "Monaragala City",
+      "Thanamalwila",
+      "Wellawaya"
+    ],
+    "Mullativu": [
+      "Mullativu City"
+    ],
+    "Nuwara Eliya": [
+      "Hatton",
+      "Nuwara Eliya City",
+      "Walapane"
+    ],
+    "Polonnaruwa": [
+      "Hingurakgoda",
+      "Medirigiriya",
+      "Polonnaruwa City"
+    ],
+    "Puttalam": [
+      "Anamaduwa",
+      "Chilaw",
+      "Dankotuwa",
+      "Marawila",
+      "Nattandiya",
+      "Puttalam City",
+      "Wennappuwa"
+    ],
+    "Ratnapura": [
+      "Balangoda",
+      "Eheliyagoda",
+      "Embilipitiya",
+      "Kahawatta",
+      "Kuruwita",
+      "Pelmadulla",
+      "Ratnapura City"
+    ],
+    "Trincomalee": [
+      "Trincomalee City"
+    ],
+    "Vavuniya": [
+      "Vavuniya City"
+    ]
+  },
+  "city_distance_map": {
+    "Ampara||Akkarepattu": 221.83,
+    "Ampara||Ampara City": 211.7,
+    "Ampara||Kalmunai": 222.88,
+    "Ampara||Komari": 218.54,
+    "Anuradhapura||Anuradhapura City": 172.69,
+    "Anuradhapura||Eppawala": 148.24,
+    "Anuradhapura||Galenbindunuwewa": 178.84,
+    "Anuradhapura||Galnewa": 140.62,
+    "Anuradhapura||Kekirawa": 148.3,
+    "Anuradhapura||Mihintale": 173.84,
+    "Anuradhapura||Nochchiyagama": 155.96,
+    "Anuradhapura||Talawa": 153.47,
+    "Badulla||Badulla City": 133.29,
+    "Badulla||Bandarawela": 125.74,
+    "Badulla||Diyatalawa": 121.56,
+    "Badulla||Mahiyanganaya": 135.84,
+    "Badulla||Passara": 142.41,
+    "Badulla||Welimada": 115.57,
+    "Batticaloa||Batticaloa City": 182.84,
+    "Colombo||Angoda": 7.38,
+    "Colombo||Athurugiriya": 15.71,
+    "Colombo||Avissawella": 35.43,
+    "Colombo||Battaramulla": 7.76,
+    "Colombo||Boralesgamuwa": 11.25,
+    "Colombo||Colombo 1": 3.18,
+    "Colombo||Colombo 10": 1.01,
+    "Colombo||Colombo 11": 1.48,
+    "Colombo||Colombo 12": 1.3,
+    "Colombo||Colombo 13": 2.37,
+    "Colombo||Colombo 14": 2.91,
+    "Colombo||Colombo 15": 4.35,
+    "Colombo||Colombo 2": 1.02,
+    "Colombo||Colombo 3": 1.86,
+    "Colombo||Colombo 4": 4.3,
+    "Colombo||Colombo 5": 4.46,
+    "Colombo||Colombo 6": 5.97,
+    "Colombo||Colombo 7": 2.63,
+    "Colombo||Colombo 8": 2.58,
+    "Colombo||Colombo 9": 2.05,
+    "Colombo||Dehiwala": 8.96,
+    "Colombo||Godagama": 21.11,
+    "Colombo||Hanwella": 24.52,
+    "Colombo||Homagama": 19.08,
+    "Colombo||Kaduwela": 14.53,
+    "Colombo||Kalubowila": 22.85,
+    "Colombo||Kesbewa": 18.36,
+    "Colombo||Kohuwala": 7.28,
+    "Colombo||Kolonnawa": 3.17,
+    "Colombo||Kotikawatta": 5.08,
+    "Colombo||Kottawa": 15.18,
+    "Colombo||Kotte": 6.54,
+    "Colombo||Maharagama": 10.8,
+    "Colombo||Malabe": 12.08,
+    "Colombo||Meegoda": 23.59,
+    "Colombo||Moratuwa": 17.61,
+    "Colombo||Mount Lavinia": 9.75,
+    "Colombo||Nawala": 4.85,
+    "Colombo||Nugegoda": 7.47,
+    "Colombo||Padukka": 22.85,
+    "Colombo||Pannipitiya": 14.5,
+    "Colombo||Piliyandala": 16.56,
+    "Colombo||Polgasowita": 21.36,
+    "Colombo||Rajagiriya": 4.07,
+    "Colombo||Ranala": 18.91,
+    "Colombo||Ratmalana": 12.2,
+    "Colombo||Talawatugoda": 11.21,
+    "Colombo||Wellampitiya": 4.43,
+    "Galle||Ahangama": 117.86,
+    "Galle||Ambalangoda": 81.12,
+    "Galle||Baddegama": 91.11,
+    "Galle||Balapitiya": 74.11,
+    "Galle||Batapola": 83.7,
+    "Galle||Bentota": 57.74,
+    "Galle||Elpitiya": 78.39,
+    "Galle||Galle City": 103.24,
+    "Galle||Hikkaduwa": 94.06,
+    "Galle||Karandeniya": 74.35,
+    "Galle||Karapitiya": 103.44,
+    "Galle||Kosgoda": 68.37,
+    "Galle||Neluwa": 81.3,
+    "Galle||Uragasmanhandiya": 69.04,
+    "Gampaha||Biyagama": 14.07,
+    "Gampaha||Delgoda": 23.03,
+    "Gampaha||Divulapitiya": 38.88,
+    "Gampaha||Dompe": 21.57,
+    "Gampaha||Gampaha City": 24.42,
+    "Gampaha||Ganemulla": 18.94,
+    "Gampaha||Gonawala": 10.45,
+    "Gampaha||Ja-Ela": 18.28,
+    "Gampaha||Kadawatha": 14.27,
+    "Gampaha||Kandana": 12.72,
+    "Gampaha||Katunayake": 27.0,
+    "Gampaha||Kelaniya": 7.38,
+    "Gampaha||Kiribathgoda": 12.16,
+    "Gampaha||Kirindiwela": 33.51,
+    "Gampaha||Minuwangoda": 29.2,
+    "Gampaha||Mirigama": 48.89,
+    "Gampaha||Miriswatta": 65.69,
+    "Gampaha||Negombo": 34.3,
+    "Gampaha||Nittambuwa": 35.48,
+    "Gampaha||Peliyagoda": 4.93,
+    "Gampaha||Pugoda": 28.17,
+    "Gampaha||Ragama": 13.79,
+    "Gampaha||Seeduwa": 21.06,
+    "Gampaha||Veyangoda": 38.02,
+    "Gampaha||Wattala": 7.6,
+    "Gampaha||Weliweriya": 22.42,
+    "Gampaha||Yakkala": 25.88,
+    "Hambantota||Ambalantota": 149.79,
+    "Hambantota||Beliatta": 137.67,
+    "Hambantota||Hambantota City": 161.96,
+    "Hambantota||Tangalla": 138.97,
+    "Hambantota||Tissamaharama": 163.59,
+    "Jaffna||Chavakachcheri": 308.95,
+    "Jaffna||Jaffna City": 304.06,
+    "Jaffna||Nallur": 305.86,
+    "Kalutara||Alutgama": 56.36,
+    "Kalutara||Bandaragama": 27.67,
+    "Kalutara||Beruwala": 59.21,
+    "Kalutara||Gonapola": 25.24,
+    "Kalutara||Horana": 29.96,
+    "Kalutara||Ingiriya": 41.06,
+    "Kalutara||Kalutara City": 40.17,
+    "Kalutara||Kevitiyagala": 61.71,
+    "Kalutara||Matugama": 52.62,
+    "Kalutara||Panadura": 23.46,
+    "Kalutara||Wadduwa": 31.57,
+    "Kandy||Ampitiya": 96.2,
+    "Kandy||Digana": 110.79,
+    "Kandy||Dodamwala": 85.21,
+    "Kandy||Doluwa": 90.87,
+    "Kandy||Galagedara": 85.94,
+    "Kandy||Gampola": 84.08,
+    "Kandy||Kadugannawa": 78.12,
+    "Kandy||Kandy City": 95.67,
+    "Kandy||Katugastota": 93.64,
+    "Kandy||Kundasale": 100.78,
+    "Kandy||Madawala Bazaar": 100.09,
+    "Kandy||Nawalapitiya": 73.08,
+    "Kandy||Peradeniya": 90.95,
+    "Kandy||Pilimatalawa": 85.96,
+    "Kandy||Poththapitiya": 81.22,
+    "Kandy||Udunuwara": 84.49,
+    "Kandy||Wattegama": 101.73,
+    "Kegalle||Dehiowita": 44.17,
+    "Kegalle||Galigamuwa": 56.75,
+    "Kegalle||Kegalle City": 64.71,
+    "Kegalle||Kitulgala": 59.51,
+    "Kegalle||Mawanella": 73.88,
+    "Kegalle||Rambukkana": 75.81,
+    "Kegalle||Ruwanwella": 45.65,
+    "Kegalle||Warakapola": 45.46,
+    "Kegalle||Yatiyantota": 48.32,
+    "Kilinochchi||Kilinochchi City": 287.19,
+    "Kurunegala||Alawwa": 57.99,
+    "Kurunegala||Bingiriya": 79.83,
+    "Kurunegala||Galgamuwa": 135.26,
+    "Kurunegala||Giriulla": 54.46,
+    "Kurunegala||Hettipola": 143.58,
+    "Kurunegala||Ibbagamuwa": 95.44,
+    "Kurunegala||Kuliyapitiya": 65.52,
+    "Kurunegala||Kurunegala City": 73.48,
+    "Kurunegala||Mawathagama": 85.63,
+    "Kurunegala||Narammala": 69.01,
+    "Kurunegala||Nikaweratiya": 95.27,
+    "Kurunegala||Pannala": 101.94,
+    "Kurunegala||Polgahawela": 64.61,
+    "Kurunegala||Wariyapola": 88.27,
+    "Matale||Dambulla": 141.19,
+    "Matale||Galewela": 114.38,
+    "Matale||Matale City": 116.66,
+    "Matale||Palapathwela": 107.99,
+    "Matale||Ukuwela": 101.3,
+    "Matara||Akuressa": 114.3,
+    "Matara||Deniyaya": 109.89,
+    "Matara||Dikwella": 140.57,
+    "Matara||Hakmana": 127.72,
+    "Matara||Kamburupitiya": 122.1,
+    "Matara||Kekanadurra": 135.45,
+    "Matara||Matara City": 127.35,
+    "Matara||Weligama": 121.45,
+    "Monaragala||Bibile": 157.08,
+    "Monaragala||Buttala": 179.68,
+    "Monaragala||Monaragala City": 168.2,
+    "Monaragala||Thanamalwila": 149.04,
+    "Monaragala||Wellawaya": 138.94,
+    "Mullativu||Mullativu City": 254.02,
+    "Nuwara Eliya||Hatton": 78.69,
+    "Nuwara Eliya||Nuwara Eliya City": 95.64,
+    "Nuwara Eliya||Walapane": 107.49,
+    "Polonnaruwa||Hingurakgoda": 188.65,
+    "Polonnaruwa||Medirigiriya": 182.1,
+    "Polonnaruwa||Polonnaruwa City": 168.3,
+    "Puttalam||Anamaduwa": 106.42,
+    "Puttalam||Chilaw": 86.95,
+    "Puttalam||Dankotuwa": 44.38,
+    "Puttalam||Marawila": 58.29,
+    "Puttalam||Nattandiya": 53.32,
+    "Puttalam||Puttalam City": 135.27,
+    "Puttalam||Wennappuwa": 45.31,
+    "Ratnapura||Balangoda": 103.98,
+    "Ratnapura||Eheliyagoda": 42.89,
+    "Ratnapura||Embilipitiya": 136.74,
+    "Ratnapura||Kahawatta": 87.17,
+    "Ratnapura||Kuruwita": 58.36,
+    "Ratnapura||Pelmadulla": 78.95,
+    "Ratnapura||Ratnapura City": 68.81,
+    "Trincomalee||Trincomalee City": 216.33,
+    "Vavuniya||Vavuniya City": 230.91
+  },
+  "district_distance_map": {
+    "Ampara": 221.83,
+    "Anuradhapura": 172.69,
+    "Badulla": 125.74,
+    "Batticaloa": 182.84,
+    "Colombo": 7.47,
+    "Galle": 103.24,
+    "Gampaha": 18.28,
+    "Hambantota": 144.38,
+    "Jaffna": 304.06,
+    "Kalutara": 27.67,
+    "Kandy": 95.67,
+    "Kegalle": 64.71,
+    "Kilinochchi": 287.19,
+    "Kurunegala": 73.48,
+    "Matale": 116.66,
+    "Matara": 127.35,
+    "Monaragala": 168.2,
+    "Mullativu": 254.02,
+    "Nuwara Eliya": 95.64,
+    "Polonnaruwa": 168.3,
+    "Puttalam": 58.29,
+    "Ratnapura": 68.81,
+    "Trincomalee": 216.33,
+    "Vavuniya": 230.91
+  },
+  "model_defaults": {
+    "Alfa Romeo||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1800
+    },
+    "Audi||A1": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Audi||A3": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Audi||A4": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1798
+    },
+    "Audi||A5": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Audi||A6": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1900
+    },
+    "Audi||A8": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 2000
+    },
+    "Audi||Q2": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Audi||Q3": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Audi||Q4 E-Tron S Line": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 150
+    },
+    "Audi||Q5": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Audi||Q7": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Audi||Q8 E Tron 50": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 50
+    },
+    "Audi||e-tron": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 198
+    },
+    "BAIC||Other Model": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BAIC||X55 II": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BMW||218i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 1500
+    },
+    "BMW||220i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BMW||225XE": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BMW||316i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BMW||318i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BMW||320d": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||320i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||420i": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||520d": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||520i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||523i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||525i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2250
+    },
+    "BMW||530e": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||630i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||735Li": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 3000
+    },
+    "BMW||740Le": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||740e": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||740i": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "BMW||ActiveHybrid 7": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "BMW||M3": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "BMW||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2250
+    },
+    "BMW||X1": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BMW||X3": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "BMW||X5": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "BMW||X5 M": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "BMW||i3": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 125
+    },
+    "BMW||i5": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1198
+    },
+    "BMW||i7": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Electric",
+      "transmission": "Tiptronic",
+      "engine_cc": 4000
+    },
+    "BMW||i8": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BYD||ATTO 3": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 575
+    },
+    "BYD||Other model": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BYD||Seal": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 125
+    },
+    "BYD||Sealion 6": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BYD||Sealion 8 DM-p": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "BYD||Shark 6": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Bajaj||Qute": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 216
+    },
+    "Bentley||Bentayga": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4400
+    },
+    "Bentley||Flying Spur": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3500
+    },
+    "Bentley||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 4000
+    },
+    "Borgward||BX5": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Cadillac||Other Model": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 6200
+    },
+    "Chery||QQ": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 806
+    },
+    "Chery||Tiggo": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1490
+    },
+    "Chevrolet||Aveo": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1299
+    },
+    "Chevrolet||Camaro": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Chevrolet||Cruze": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "DFSK||Glory": {
+      "vehicle_type": "Car",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "DFSK||Glory-i-Auto": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "DFSK||Other Model": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "DFSK||V27": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Daewoo||Lanos": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Daewoo||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1150
+    },
+    "Daihatsu||Atrai Wagon": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Daihatsu||Attrai": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 650
+    },
+    "Daihatsu||Boon": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Daihatsu||Canbus": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Daihatsu||Cast Activa": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Daihatsu||Charade": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    },
+    "Daihatsu||Charmant": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 708
+    },
+    "Daihatsu||Copen": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 658
+    },
+    "Daihatsu||Cuore": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 850
+    },
+    "Daihatsu||Esse": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Daihatsu||Hijet": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Daihatsu||Mira": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Daihatsu||Move": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 655
+    },
+    "Daihatsu||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Daihatsu||Rocky": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Daihatsu||Taft": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Daihatsu||Tanto": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Daihatsu||Terios": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Datsun||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2753
+    },
+    "Datsun||Redi Go": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 800
+    },
+    "Dongfeng||Box EV": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Ferrari||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2996
+    },
+    "Fiat||Linea": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 1300
+    },
+    "Fiat||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1100
+    },
+    "Fiat||Punto": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 1200
+    },
+    "Fiat||Uno": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1150
+    },
+    "Ford||Ecosport": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Ford||Everest": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "Ford||Festiva": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1300
+    },
+    "Ford||Fiesta": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Ford||Focus": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Ford||Laser": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Ford||Mustang": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2300
+    },
+    "Ford||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1300
+    },
+    "Ford||Ranger": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Ford||Raptor Ranger": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Ford||Territory": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1800
+    },
+    "Honda||Accord": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1800
+    },
+    "Honda||Acty": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Honda||CRV": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Honda||City": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1497
+    },
+    "Honda||Civic": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "Honda||Crossroad": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1800
+    },
+    "Honda||Fit": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1498
+    },
+    "Honda||Fit Aria": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1490
+    },
+    "Honda||Fit She's": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1330
+    },
+    "Honda||Fit Shuttle": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1330
+    },
+    "Honda||Freed": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Honda||Grace": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Honda||Insight": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1330
+    },
+    "Honda||Integra": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Honda||N-Box": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 655
+    },
+    "Honda||N-WGN": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Honda||Vezel": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Honda||Vezel RS Premium": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Honda||WR-V": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Hyundai||Accent": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1496
+    },
+    "Hyundai||Atos": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Hyundai||Creta": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Hyundai||Elantra": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1600
+    },
+    "Hyundai||Eon": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 814
+    },
+    "Hyundai||Excel": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Hyundai||Grand i10": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Hyundai||Ioniq": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1580
+    },
+    "Hyundai||Matrix": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1599
+    },
+    "Hyundai||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "Hyundai||Santa Fe": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2200
+    },
+    "Hyundai||Santro": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    },
+    "Hyundai||Sonata": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Hyundai||Stellar": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1450
+    },
+    "Hyundai||Tucson": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Hyundai||Venue": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Isuzu||Fargo": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 2800
+    },
+    "Isuzu||Gemini": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1700
+    },
+    "Isuzu||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2800
+    },
+    "Isuzu||Panther": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2500
+    },
+    "Isuzu||Smart cab": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2499
+    },
+    "JAC||Other Model": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2386
+    },
+    "JAC||T9": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "JAECOO||J7": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "JAECOO||J8": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1750
+    },
+    "JAECOO||Other Model": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Jaguar||F-Pace": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Jaguar||XE": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Jaguar||XF": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2200
+    },
+    "Jeep||Cherokee": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2800
+    },
+    "Jeep||Compass": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Jeep||Gladiator Rubicon": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3600
+    },
+    "Jeep||Grand Cherokee": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3700
+    },
+    "Jeep||Renegade": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Jeep||Wrangler": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2800
+    },
+    "Jetour||T2": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Kaiyi||X3 Pro EV": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 550
+    },
+    "Kia||Cadenza": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 2000
+    },
+    "Kia||Carens": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Kia||Cerato": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Kia||Optima": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Kia||Picanto": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Kia||Rio": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Kia||Sephia": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Kia||Sonet": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Kia||Sorento": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2200
+    },
+    "Kia||Spectra": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1498
+    },
+    "Kia||Sportage": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Kia||Stonic": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 999
+    },
+    "Kia||Syros": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Land Rover||Defender": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Land Rover||Defender 110": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Land Rover||Discovery": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Land Rover||Discovery Sport": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1999
+    },
+    "Land Rover||Freelander": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2179
+    },
+    "Land Rover||Range Rover": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Land Rover||Range Rover Evoque": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Land Rover||Range Rover PHEV": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Tiptronic",
+      "engine_cc": 2000
+    },
+    "Land Rover||Range Rover Sport": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Land Rover||Range Rover Velar": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Lexus||HS250H": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2350
+    },
+    "Lexus||LBX": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Lexus||LS500h": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3500
+    },
+    "Lexus||LX570": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 5700
+    },
+    "Lexus||LX600": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3500
+    },
+    "Lexus||RX350": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2400
+    },
+    "Lexus||RX450": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3456
+    },
+    "Lexus||RX500h": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2400
+    },
+    "Lexus||UX": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3300
+    },
+    "Lotus||Eletre R-Dynamic": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 900
+    },
+    "MG||HS Hybrid+": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "MG||Hector Plus": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "MG||MG4 V Long Range": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 60
+    },
+    "MG||ZS": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Mahindra||Bolero": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2523
+    },
+    "Mahindra||KUV 100": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1198
+    },
+    "Mahindra||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2600
+    },
+    "Mahindra||Scorpio": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2179
+    },
+    "Mahindra||Scorpio Pikup": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2179
+    },
+    "Mahindra||XUV 3XO": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Maruti Suzuki||800": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 800
+    },
+    "Maruti Suzuki||Alto": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 800
+    },
+    "Maxus||T90": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mazda||2": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mazda||3": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1320
+    },
+    "Mazda||6": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2400
+    },
+    "Mazda||Brawny": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 2200
+    },
+    "Mazda||CX-5": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mazda||Carol": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Mazda||Demio": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "Mazda||Familia": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1490
+    },
+    "Mazda||Flair": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Mazda||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Mazda||Scrum": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Mercedes Benz||A180": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1350
+    },
+    "Mercedes Benz||C160": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mercedes Benz||C180": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Mercedes Benz||C200": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mercedes Benz||C220": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2150
+    },
+    "Mercedes Benz||C250": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||C300": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2200
+    },
+    "Mercedes Benz||C350": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||CLA 180": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mercedes Benz||CLA 200": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mercedes Benz||CLA 250": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Tiptronic",
+      "engine_cc": 1300
+    },
+    "Mercedes Benz||CLK 240 Coupe": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||CLS": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||E200": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1800
+    },
+    "Mercedes Benz||E240": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2600
+    },
+    "Mercedes Benz||E250": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||E300": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2100
+    },
+    "Mercedes Benz||E350": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||EQB": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 140
+    },
+    "Mercedes Benz||EQB 300": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 180
+    },
+    "Mercedes Benz||EQE 300": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 500
+    },
+    "Mercedes Benz||EQS 450": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Electric",
+      "transmission": "Tiptronic",
+      "engine_cc": 450
+    },
+    "Mercedes Benz||G Wagon": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4000
+    },
+    "Mercedes Benz||G450d": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Mercedes Benz||G63 AMG": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4000
+    },
+    "Mercedes Benz||GLA 180": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 1600
+    },
+    "Mercedes Benz||GLA 200": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Mercedes Benz||GLB": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "Mercedes Benz||GLC 250": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1991
+    },
+    "Mercedes Benz||GLC 300": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1999
+    },
+    "Mercedes Benz||GLE 300D": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1991
+    },
+    "Mercedes Benz||GLE 400": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||GLS 600": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4000
+    },
+    "Mercedes Benz||GLS350": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2987
+    },
+    "Mercedes Benz||ML320": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3200
+    },
+    "Mercedes Benz||ML350": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3498
+    },
+    "Mercedes Benz||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mercedes Benz||S300": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Mercedes Benz||S320": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Mercedes Benz||S350": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2800
+    },
+    "Mercedes Benz||S500": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3850
+    },
+    "Mercedes Benz||S560": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4000
+    },
+    "Mercedes Benz||S580e": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Mercedes Benz||SL 400": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1991
+    },
+    "Mercedes Benz||SLK 200": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1798
+    },
+    "Mercedes Benz||X250d": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2300
+    },
+    "Micro||Almas Turbo": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 1500
+    },
+    "Micro||BAIC": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Micro||Emgrand": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1794
+    },
+    "Micro||Geely": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Micro||Glory": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Micro||Korondo": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Micro||Kyron": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2099
+    },
+    "Micro||MX 7": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1499
+    },
+    "Micro||Mpv": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Micro||Panda": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    },
+    "Micro||Panda Cross": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1300
+    },
+    "Micro||Rexton": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2700
+    },
+    "Micro||Trend": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1075
+    },
+    "Mini||Cooper": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mini||Countryman": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 1500
+    },
+    "Mitsubishi||ASX": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1750
+    },
+    "Mitsubishi||Colt": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1210
+    },
+    "Mitsubishi||Delica": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 1630
+    },
+    "Mitsubishi||EK Custom": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Mitsubishi||Eclipse Cross": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mitsubishi||L200": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2500
+    },
+    "Mitsubishi||L300": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 1400
+    },
+    "Mitsubishi||Lancer": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1400
+    },
+    "Mitsubishi||Minicab": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Mitsubishi||Montero": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Mitsubishi||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mitsubishi||Outlander": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Mitsubishi||Pajero": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2650
+    },
+    "Mitsubishi||RVR": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2000
+    },
+    "Mitsubishi||Strada": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2500
+    },
+    "Mitsubishi||Triton GSR": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2450
+    },
+    "Mitsubishi||Xpander": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Mitsubishi||eK Space": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Mitsubishi||eK Wagon": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Nissan||AD Wagon": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1280
+    },
+    "Nissan||Almera": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Nissan||B11": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1400
+    },
+    "Nissan||Bluebird": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Nissan||Caravan": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 2660
+    },
+    "Nissan||Cefiro": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Nissan||Clipper": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Nissan||Dayz": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Nissan||Double cab": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2575
+    },
+    "Nissan||Dualis": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Nissan||Dutsun": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 1482
+    },
+    "Nissan||FB13": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1400
+    },
+    "Nissan||GT-R": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3800
+    },
+    "Nissan||Gravite": {
+      "vehicle_type": "Car",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Nissan||Juke": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Nissan||Largo": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 1950
+    },
+    "Nissan||Leaf": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 80
+    },
+    "Nissan||Lucino": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1490
+    },
+    "Nissan||Magnite": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Nissan||March": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Nissan||NV200": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Nissan||NV350": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Manual",
+      "engine_cc": 2500
+    },
+    "Nissan||Navara": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "Nissan||Other Model": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "Nissan||Patrol": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3750
+    },
+    "Nissan||Presea": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1830
+    },
+    "Nissan||Primera": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1995
+    },
+    "Nissan||Pulsar": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1985
+    },
+    "Nissan||Qashqai": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1197
+    },
+    "Nissan||ROOX HIGHWAY STAR X": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Nissan||Roox": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Nissan||Serena": {
+      "vehicle_type": "Car",
+      "body_type": "Van",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1430
+    },
+    "Nissan||Sunny": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Nissan||Sylphy": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1800
+    },
+    "Nissan||Teana": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2400
+    },
+    "Nissan||Tekton": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    },
+    "Nissan||Tiida": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Nissan||Vanette": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 1975
+    },
+    "Nissan||Wingroad": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Nissan||X Trail E Power": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Nissan||X-Trail": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Other brand||Other model": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 2700
+    },
+    "Perodua||Axia": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Perodua||Bezza": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Perodua||Kancil": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 850
+    },
+    "Perodua||Kelisa": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Perodua||Kenari": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Perodua||Viva Elite": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Peugeot||2008": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1490
+    },
+    "Peugeot||3008": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Peugeot||406": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1761
+    },
+    "Peugeot||407": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1749
+    },
+    "Peugeot||5008": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Peugeot||508": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Peugeot||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 1796
+    },
+    "Porsche||718 Boxter": {
+      "vehicle_type": "Car",
+      "body_type": "Convertible",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Porsche||718 Cayman": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Porsche||911 Carrera": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Porsche||911 GT3": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4000
+    },
+    "Porsche||911 GTS": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4000
+    },
+    "Porsche||Cayenne": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Tiptronic",
+      "engine_cc": 3000
+    },
+    "Porsche||Macan": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Porsche||Panamera": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3900
+    },
+    "Porsche||Taycan": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 350
+    },
+    "Proton||Waja": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Proton||Wira": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1400
+    },
+    "Renault||KWID": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 800
+    },
+    "Rivon||320 Elviria": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 550
+    },
+    "Rivon||G 050": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 500
+    },
+    "Skoda||Karoq": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 80
+    },
+    "Skoda||Kylaq": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Ssang Yong||Actyon": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Ssang Yong||Korando": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Ssang Yong||Kyron": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Ssang Yong||Rexton": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2700
+    },
+    "Subaru||Crosstrek": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Tiptronic",
+      "engine_cc": 2000
+    },
+    "Subaru||Forester": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 1900
+    },
+    "Subaru||Impreza": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Subaru||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1300
+    },
+    "Subaru||STI": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Subaru||XV": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Tiptronic",
+      "engine_cc": 2000
+    },
+    "Suzuki||A-Star": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    },
+    "Suzuki||Alto": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 800
+    },
+    "Suzuki||Baleno": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Suzuki||Celerio": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Suzuki||Cultus": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1250
+    },
+    "Suzuki||Ertiga": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1400
+    },
+    "Suzuki||Escudo": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2195
+    },
+    "Suzuki||Estilo": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    },
+    "Suzuki||Every": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Suzuki||Fronx": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Suzuki||Grand Vitara": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 2000
+    },
+    "Suzuki||Hustler": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 659
+    },
+    "Suzuki||Ignis": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1240
+    },
+    "Suzuki||Jimny": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 830
+    },
+    "Suzuki||Liana": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Suzuki||Maruti": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 800
+    },
+    "Suzuki||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 654
+    },
+    "Suzuki||SX4": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1600
+    },
+    "Suzuki||Smile": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Suzuki||Spacia": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Suzuki||Swift": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Suzuki||Vitara": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Suzuki||Wagon R": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 658
+    },
+    "Suzuki||Wagon R FX": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Suzuki||Wagon R FZ": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 654
+    },
+    "Suzuki||Wagon R Stingray": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Suzuki||Wagon R ZX": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 660
+    },
+    "Suzuki||XBee": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Suzuki||Zen": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 993
+    },
+    "Tata||Curvv": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Tata||Indica": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1200
+    },
+    "Tata||Nano": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 624
+    },
+    "Tata||Nexon": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Tata||Sumo": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1974
+    },
+    "Tesla||Model 3": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 194
+    },
+    "Tesla||Model Y": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Electric",
+      "transmission": "Tiptronic",
+      "engine_cc": 194
+    },
+    "Toyota||4Runner": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Toyota||Allex": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Allion": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Alphard": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "Toyota||Aqua": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Avanza": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Axio": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Belta": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1145
+    },
+    "Toyota||CHR": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Toyota||Caldina": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 1950
+    },
+    "Toyota||Camry": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2450
+    },
+    "Toyota||Carina": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Corolla": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Corona": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Toyota||Crown": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "Toyota||Cynos": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1500
+    },
+    "Toyota||Dolphin": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Manual",
+      "engine_cc": 2000
+    },
+    "Toyota||FJ Cruiser": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3325
+    },
+    "Toyota||Fortuner": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Toyota||GDH": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2800
+    },
+    "Toyota||Harrier": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2400
+    },
+    "Toyota||Hiace": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Diesel",
+      "transmission": "Unknown",
+      "engine_cc": 2624
+    },
+    "Toyota||Hiace KDH": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2800
+    },
+    "Toyota||Hilux": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2800
+    },
+    "Toyota||Hyryder": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1495
+    },
+    "Toyota||Hyryder V": {
+      "vehicle_type": "Car",
+      "body_type": "Other / Unspecified",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||IST": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "Toyota||KDH": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Toyota||KR42V": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1780
+    },
+    "Toyota||Land Cruiser": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 3000
+    },
+    "Toyota||Land Cruiser 79": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "engine_cc": 4200
+    },
+    "Toyota||Land Cruiser Prado": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2700
+    },
+    "Toyota||Land Cruiser Sahara": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 4200
+    },
+    "Toyota||Liteace": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Unknown",
+      "engine_cc": 1830
+    },
+    "Toyota||Mark": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2449
+    },
+    "Toyota||Noah": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1970
+    },
+    "Toyota||Other Model": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1990
+    },
+    "Toyota||Passo": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Pixis": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 650
+    },
+    "Toyota||Platz": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Premio": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Prius": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1798
+    },
+    "Toyota||RAV4": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Tiptronic",
+      "engine_cc": 2490
+    },
+    "Toyota||Raize": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1200
+    },
+    "Toyota||Roomy": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Rush": {
+      "vehicle_type": "Car",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Sienta": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Soluna": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1450
+    },
+    "Toyota||Sprinter": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Toyota||Starlet": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1300
+    },
+    "Toyota||Supra": {
+      "vehicle_type": "Car",
+      "body_type": "Coupe/Sports",
+      "fuel_type": "Petrol",
+      "transmission": "Tiptronic",
+      "engine_cc": 3000
+    },
+    "Toyota||TUNDRA": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 3500
+    },
+    "Toyota||Taisor": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Tank": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Tercel": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Toyota||Townace": {
+      "vehicle_type": "Van",
+      "body_type": "Van",
+      "fuel_type": "Unknown",
+      "transmission": "Automatic",
+      "engine_cc": 1975
+    },
+    "Toyota||Urban Cruiser": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||UrbanCruiser Hyryder": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Vanguard": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2360
+    },
+    "Toyota||Vellfire": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2500
+    },
+    "Toyota||Vios": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Toyota||Vista": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Toyota||Vitz": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Voxy": {
+      "vehicle_type": "Car",
+      "body_type": "MPV",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1800
+    },
+    "Toyota||Wigo": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Yaris": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Toyota||Yaris Ativ": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1345
+    },
+    "Toyota||Yaris Cross": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 1500
+    },
+    "Volkswagen||Beetle": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1300
+    },
+    "Volkswagen||Golf": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Volkswagen||ID": {
+      "vehicle_type": "Car",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Electric",
+      "transmission": "Automatic",
+      "engine_cc": 1062
+    },
+    "Volkswagen||Other Model": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic",
+      "engine_cc": 2995
+    },
+    "Volkswagen||Passat": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Diesel",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Volkswagen||Polo": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Volkswagen||T-Cross": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Volkswagen||Taigun": {
+      "vehicle_type": "Car",
+      "body_type": "Station wagon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Volkswagen||Tiguan": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1400
+    },
+    "Volkswagen||Virtus": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 1000
+    },
+    "Volvo||850": {
+      "vehicle_type": "Car",
+      "body_type": "Saloon",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 2000
+    },
+    "Volvo||XC90": {
+      "vehicle_type": "SUV / 4x4",
+      "body_type": "SUV / 4x4",
+      "fuel_type": "Petrol",
+      "transmission": "Automatic",
+      "engine_cc": 2000
+    },
+    "Zotye||Extreme": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 2100
+    },
+    "Zotye||Z100": {
+      "vehicle_type": "Car",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol",
+      "transmission": "Manual",
+      "engine_cc": 1000
+    }
+  }
+}
