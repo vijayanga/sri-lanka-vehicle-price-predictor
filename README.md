@@ -32,8 +32,6 @@ Developed for **CM4371 — Machine Learning & Pattern Recognition**.
 │   ├── scraper/
 │   │   ├── ikman_parser.py                 # Embedded JSON extraction & PII sanitization
 │   │   ├── ikman_scraper.py                # Polite, resumable, checkpointed scraper
-│   │   ├── parser.py                       # Reusable HTML parser (riyasewana.com)
-│   │   ├── riyasewana_scraper.py           # Low-rate secondary scraper (riyasewana.com)
 │   │   └── validate_dataset.py             # Dataset validation & summary statistics
 │   └── preprocessing.py                    # Text recovery, anomaly removal & feature engineering
 ├── requirements.txt
